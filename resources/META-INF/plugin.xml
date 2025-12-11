@@ -1,0 +1,39 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>IsLand_solarized</id>
+    <version>1.0.0</version>
+
+    <!-- Public plugin name should be written in Title Case.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+    <name>IsLand_solarized</name>
+    <category>UI</category>
+
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor>HanXx</vendor>
+
+    <idea-version since-build="253.28294"/>
+
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+    <description><![CDATA[
+        A IsLand-Style theme based on Solarized for better experience.<br>
+        Hope you like it. <br>
+        Plz make sure your version is later than 2025.3. <br>
+    ]]></description>
+
+    <!-- Short summary of new features and bugfixes in the latest plugin version.
+         Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
+    <change-notes><![CDATA[
+        1.0.0 :I'm new to theme development. There's a bug that I can't fix. I can't hide the border by using a 100% transparent color in the theme JSON files. The SDK version I'm using is IntelliJ IDEA IU-253.28294.334. I'll try to fix it in the future.
+    ]]></change-notes>
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="IsLand_solarized" path="/theme/IsLand_solarized.theme.json"/>
+        <themeProvider id="IsLand_solarized_dark" path="/theme/IsLand_solarized_darker.theme.json"/>
+    </extensions>
+</idea-plugin>
